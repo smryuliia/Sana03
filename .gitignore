@@ -1,0 +1,32 @@
+## .gitignore для Visual Studio C# проектів
+
+# Файли збірки
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
+
+# Файли Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.ilk
+*.log
+
+# Файли резервних копій
+*.bak
+*.tmp
+
+# Файли пакетів
+packages/
+*.nupkg
+
+# Файли операційної системи
+Thumbs.db
+.DS_Store
